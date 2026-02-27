@@ -1,5 +1,5 @@
 {
-  "name": "@plainly-videos/mcp-server",
+  "name": "@iflow-mcp/plainly-videos-mcp-server",
   "version": "1.0.5",
   "description": "MCP server for Plainly Videos that allows browsing designs and projects, as well as rendering videos.",
   "license": "MIT",
@@ -31,7 +31,9 @@
   ],
   "type": "module",
   "module": "src/smithery.ts",
-  "bin": "dist/cli.js",
+  "bin": {
+    "iflow-mcp_plainly-videos-mcp-server": "dist/cli.js"
+  },
   "files": [
     "dist"
   ],
